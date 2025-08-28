@@ -17,7 +17,7 @@ function App() {
 
   useEffect(()=>{
 
-
+//Not required as grid is already initialized
 
 
   }, []);
@@ -85,11 +85,7 @@ function App() {
   return (
     <>
       <div>
-
-       
-          {/* <img src={viteLogo} className="logo" alt="Vite logo" />
-       
-          <img src={reactLogo} className="logo react" alt="React logo" /> */}
+      
       </div>
       <div className="card">
         {gridEl.map((item, rowIndex)=>(
